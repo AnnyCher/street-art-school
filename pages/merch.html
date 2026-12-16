@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F6F6">
+  <meta name="description" content="Фирменный мерч школы стрит-арта НЕхолст — худи, футболки, кепки, шопперы, термобутылки, носки, значки и стикерпаки.">
+  <title>Мерч — НЕхолст | школа стрит-арта</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/merch.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <span id="top" aria-hidden="true"></span>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="../index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Главная навигация">
+        <a href="../index.html">Главная</a>
+        <a href="events.html">Мероприятия</a>
+        <a href="about.html">О компании</a>
+        <a href="merch.html" class="is-current" aria-current="page">Мерч</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+
+      <a class="header-cta" href="cart.html">
+        <span class="btn-text" data-text="Корзина">Корзина</span>
+        <span class="btn-icon">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO ВИТРИНЫ -->
+    <section class="merch-hero section-pad" aria-labelledby="merch-page-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="merch-hero-top reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>НЕХОЛСТ STORE · ЛИМИТИРОВАННЫЙ ДРОП // 2026</span>
+          </div>
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="../index.html">Главная</a>
+            <span>/</span>
+            <span aria-current="page">Мерч</span>
+          </nav>
+        </div>
+
+        <div class="merch-hero-grid">
+          <div class="merch-hero-copy">
+            <h1 class="merch-hero-title reveal" id="merch-page-title">
+              <span class="title-solid">УЛИЦА</span>
+              <span class="title-outline">НА ТЕБЕ</span>
+              <span class="title-accent">ДРОП №04 <b>✳</b></span>
+            </h1>
+
+            <p class="merch-hero-lead reveal">
+              Одежда и аксессуары, которые не жалко забрызгать аэрозолем на споте и не стыдно надеть на открытие выставки. Плотный хлопок, ручная шелкография и авторская графика наставников «НЕхолста».
+            </p>
+
+            <div class="merch-hero-actions reveal">
+              <a class="submit-button merch-jump-btn" href="#catalog">
+                <span>Смотреть каталог</span>
+                <b>↓</b>
+              </a>
+              <div class="merch-drop-note">
+                <span>САМОВЫВОЗ ИЗ СТУДИИ</span>
+                <strong>ИЛИ ДОСТАВКА ПО РФ</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="merch-hero-card reveal" data-parallax>
+            <div class="poster-tape" aria-hidden="true"></div>
+            <div class="merch-hero-frame">
+              <img src="../images/hoodie-main.jpg" alt="Фирменное худи школы граффити НЕхолст" fetchpriority="high">
+              <span class="merch-hero-tag">LIMITED EDITION</span>
+              <div class="merch-hero-caption">
+                <span>CAPSULE COLLECTION</span>
+                <strong>8 ПРЕДМЕТОВ В НАЛИЧИИ</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЕГУЩАЯ СТРОКА -->
+    <div class="ticker-wrap">
+      <div class="ticker" aria-label="Фирменный мерч школы граффити">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span>Ручная шелкография</span><b>✳</b><span>Лимитированный тираж</span><b>✳</b><span>Скидка 15% ученикам школы</span><b>✳</b>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span>Ручная шелкография</span><b>✳</b><span>Лимитированный тираж</span><b>✳</b><span>Скидка 15% ученикам школы</span><b>✳</b>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ВИТРИНА МАГАЗИНА (СЕТКА-ПЛИТКА) -->
+    <section class="merch-catalog section-pad" id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-top reveal">
+          <p class="section-kicker">[ 01 — ВИТРИНА ]</p>
+          <p class="section-aside">ВСЕ ВЕЩИ В НАЛИЧИИ<br>В МАСТЕРСКОЙ.</p>
+        </div>
+
+        <div class="catalog-header reveal">
+          <h2 class="section-heading" id="catalog-title">Фирменный<br><span>мерч.</span></h2>
+
+          <div class="filter-bar" role="group" aria-label="Фильтр товаров">
+            <button class="filter-btn is-active" type="button" data-filter="all">Все (8)</button>
+            <button class="filter-btn" type="button" data-filter="clothes">Одежда</button>
+            <button class="filter-btn" type="button" data-filter="accessories">Аксессуары</button>
+            <button class="filter-btn" type="button" data-filter="art">Стикеры и значки</button>
+          </div>
+        </div>
+
+        <!-- СЕТКА ТОВАРОВ -->
+        <div class="merch-grid" id="merch-grid">
+          <!-- 1. ТОЛСТОВКА (с переходом на product.html) -->
+          <article class="product-card reveal" data-category="clothes">
+            <a class="product-link-area" href="product.html" aria-label="Открыть карточку товара: Толстовка «НЕ ПРАВИЛО»">
+              <div class="product-media">
+                <img src="../images/hoodie-main.jpg" alt="Толстовка НЕхолст Heavyweight Hoodie" loading="lazy">
+                <span class="product-badge badge-red">ХИТ ДРОПА</span>
+                <span class="product-sku">01 / HOODIE</span>
+              </div>
+              <div class="product-body-top">
+                <div class="product-meta-top">
+                  <span>ОДЕЖДА · S / M / L / XL</span>
+                  <span>ФУТЕР 420 Г/М²</span>
+                </div>
+                <h3>Толстовка «НЕ ПРАВИЛО»</h3>
+                <p class="product-desc">Оверсайз худи из плотного хлопка с объёмным тегом на спине и скрытым карманом под кэпы.</p>
+              </div>
+            </a>
+            <div class="product-body-bottom">
+              <div class="product-footer">
+                <div class="product-price">
+                  <strong>5 900 ₽</strong>
+                </div>
+                <button class="buy-btn" type="button" data-product="Толстовка «НЕ ПРАВИЛО»" data-price="5 900 ₽">
+                  <span>В корзину</span>
+                  <b>+</b>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. ФУТБОЛКА (с переходом на tshirt.html) -->
+          <article class="product-card reveal" data-category="clothes">
+            <a class="product-link-area" href="tshirt.html" aria-label="Открыть карточку товара: Футболка «SPRAY TAG»">
+              <div class="product-media media-cyan">
+                <img src="../images/tshirt-main.jpg" alt="Футболка НЕхолст Spray Tag Tee" loading="lazy">
+                <span class="product-badge badge-cyan">ШЕЛКОГРАФИЯ</span>
+                <span class="product-sku">02 / T-SHIRT</span>
+              </div>
+              <div class="product-body-top">
+                <div class="product-meta-top">
+                  <span>ОДЕЖДА · S / M / L / XL</span>
+                  <span>100% ХЛОПОК 240 Г/М²</span>
+                </div>
+                <h3>Футболка «SPRAY TAG»</h3>
+                <p class="product-desc">Свободный крой, плотный воротник и принт в технике шелкографии от кураторов граффити-лаборатории.</p>
+              </div>
+            </a>
+            <div class="product-body-bottom">
+              <div class="product-footer">
+                <div class="product-price">
+                  <strong>2 900 ₽</strong>
+                </div>
+                <button class="buy-btn" type="button" data-product="Футболка «SPRAY TAG»" data-price="2 900 ₽">
+                  <span>В корзину</span>
+                  <b>+</b>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. КЕПКА -->
+          <article class="product-card reveal" data-category="accessories">
+            <div class="product-media media-pink">
+              <img src="../images/cap.png" alt="Кепка пятипанелька НЕхолст" loading="lazy">
+              <span class="product-badge badge-pink">ВЫШИВКА 3D</span>
+              <span class="product-sku">03 / CAP</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-top">
+                <span>АКСЕССУАР · ONE SIZE</span>
+                <span>ХЛОПКОВЫЙ ТВИЛ</span>
+              </div>
+              <h3>Кепка «FIVE PANEL»</h3>
+              <p class="product-desc">Пятипанельная кепка с плоским козырьком, рельефной вышивкой «НЕ» и регулируемым ремешком.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <strong>2 200 ₽</strong>
+                </div>
+                <button class="buy-btn" type="button" data-product="Кепка «FIVE PANEL»" data-price="2 200 ₽">
+                  <span>В корзину</span>
+                  <b>+</b>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. ШОППЕР -->
+          <article class="product-card reveal" data-category="accessories">
+            <div class="product-media">
+              <img src="../images/tote.png" alt="Шоппер НЕхолст для баллончиков, вид спереди" loading="lazy">
+              <span class="product-badge badge-cyan">ДЛЯ СПОТА</span>
+              <span class="product-sku">04 / TOTE BAG</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-top">
+                <span>СУМКА · 40 × 45 × 12 СМ</span>
+                <span>САРЖА 320 Г/М²</span>
+              </div>
+              <h3>Шоппер «CAN CARRIER»</h3>
+              <p class="product-desc">Усиленное дно и широкие ручки: легко выдерживает до 8 баллонов краски, скетчбук А3 и набор маркеров.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <strong>1 600 ₽</strong>
+                </div>
+                <button class="buy-btn" type="button" data-product="Шоппер «CAN CARRIER»" data-price="1 600 ₽">
+                  <span>В корзину</span>
+                  <b>+</b>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. БУТЫЛКА -->
+          <article class="product-card reveal" data-category="accessories">
+            <div class="product-media media-cyan">
+              <img src="../images/bottle.png" alt="Термобутылка НЕхолст в форме баллончика" loading="lazy">
+              <span class="product-badge badge-red">STEEL 600 МЛ</span>
+              <span class="product-sku">05 / BOTTLE</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-top">
+                <span>АКСЕССУАР · 600 МЛ</span>
+                <span>НЕРЖАВЕЮЩАЯ СТАЛЬ</span>
+              </div>
+              <h3>Бутылка «NO SPRAY»</h3>
+              <p class="product-desc">Матовая термобутылка с гравировкой логотипа школы. Держит холодную воду 24 часа на летних фестивалях.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <strong>1 900 ₽</strong>
+                </div>
+                <button class="buy-btn" type="button" data-product="Бутылка «NO SPRAY»" data-price="1 900 ₽">
+                  <span>В корзину</span>
+                  <b>+</b>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. НОСКИ -->
+          <article class="product-card reveal" data-category="clothes">
+            <div class="product-media media-pink">
+              <img src="../images/socks.png" alt="Высокие носки НЕхолст с жаккардовым узором" loading="lazy">
+              <span class="product-badge badge-pink">ЖАККАРД</span>
+              <span class="product-sku">06 / SOCKS</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-top">
+                <span>ОДЕЖДА · 36–40 / 41–45</span>
+                <span>ГРЕБЕННОЙ ХЛОПОК</span>
+              </div>
+              <h3>Носки «CYAN & PINK»</h3>
+              <p class="product-desc">Высокие скейт-носки с уплотнённой стопой и вывязанным жаккардовым логотипом «НЕХОЛСТ» на резинке.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <strong>790 ₽</strong>
+                </div>
+                <button class="buy-btn" type="button" data-product="Носки «CYAN & PINK»" data-price="790 ₽">
+                  <span>В корзину</span>
+                  <b>+</b>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. ЗНАЧКИ -->
+          <article class="product-card reveal" data-category="art">
+            <div class="product-media">
+              <img src="../images/pins.jpg" alt="Набор металлических пинов НЕхолст" loading="lazy">
+              <span class="product-badge badge-cyan">3 ШТ В НАБОРЕ</span>
+              <span class="product-sku">07 / PINS SET</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-top">
+                <span>ПИНЫ · МЕТАЛЛ + ЭМАЛЬ</span>
+                <span>ЗАСТЁЖКА БАБОЧКА</span>
+              </div>
+              <h3>Набор значков «CAPS & TAGS»</h3>
+              <p class="product-desc">Три металлических пина с твёрдой эмалью: баллончик, фирменная звёздочка ✳ и монограмма школы.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <strong>890 ₽</strong>
+                </div>
+                <button class="buy-btn" type="button" data-product="Набор значков «CAPS & TAGS»" data-price="890 ₽">
+                  <span>В корзину</span>
+                  <b>+</b>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. СТИКЕРЫ -->
+          <article class="product-card reveal" data-category="art">
+            <div class="product-media media-pink">
+              <img src="../images/stickers.jpg" alt="Стикерпак школы граффити НЕхолст" loading="lazy">
+              <span class="product-badge badge-red">18 СТИКЕРОВ</span>
+              <span class="product-sku">08 / STICKERS</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta-top">
+                <span>СТИКЕРПАК · ФОРМАТ А5</span>
+                <span>ВЛАГОСТОЙКИЙ ВИНИЛ</span>
+              </div>
+              <h3>Стикерпак «STREET BOMB»</h3>
+              <p class="product-desc">18 вырубных виниловых наклеек с тегами, персонажами и цитатами резидентов. Не выцветают на солнце и дожде.</p>
+              <div class="product-footer">
+                <div class="product-price">
+                  <strong>550 ₽</strong>
+                </div>
+                <button class="buy-btn" type="button" data-product="Стикерпак «STREET BOMB»" data-price="550 ₽">
+                  <span>В корзину</span>
+                  <b>+</b>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- БАННЕР УСЛОВИЙ ПОКУПКИ -->
+    <section class="merch-info-section section-pad" aria-labelledby="merch-info-title">
+      <div class="container">
+        <div class="merch-ticket reveal">
+          <div class="merch-ticket-copy">
+            <span class="section-kicker">КАК ЗАБРАТЬ МЕРЧ?</span>
+            <h2 class="section-heading" id="merch-info-title">Примерь в студии<br>или закажи <span>доставку.</span></h2>
+            <p>Весь тираж лежит на полках нашей мастерской — можно прийти перед занятием, пощупать ткань и подобрать размер. Для учеников и выпускников «НЕхолста» действует постоянная скидка 15% по промокоду <strong>NEHOLST15</strong>.</p>
+          </div>
+          <div class="merch-ticket-steps">
+            <div class="ticket-step">
+              <span>01</span>
+              <p>Добавь нужные вещи в корзину с витрины или из карточки товара</p>
+            </div>
+            <div class="ticket-step">
+              <span>02</span>
+              <p>Перейди в корзину и выбери доставку по России или самовывоз</p>
+            </div>
+            <div class="ticket-step">
+              <span>03</span>
+              <p>Оплати заказ картой онлайн и получи трек-номер отправления</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="../index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+      <p>НЕ жди вдохновения.<br>Создавай его сам.</p>
+      <a class="back-top" href="#top">НАВЕРХ <span>↑</span></a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> НЕХОЛСТ</span>
+      <span>СДЕЛАНО С ЛЮБОВЬЮ К УЛИЦАМ ✳</span>
+      <a href="mailto:hello@neholst.ru">HELLO@NEHOLST.RU</a>
+    </div>
+  </footer>
+
+  <!-- ПЛАВАЮЩЕЕ ОКОШКО ПЕРЕХОДА В КОРЗИНУ -->
+  <div class="cart-float-popup" id="cart-float-popup" role="region" aria-label="Уведомление о корзине">
+    <div class="cart-float-icon" id="float-cart-count">0</div>
+    <div class="cart-float-copy">
+      <p class="cart-float-title" id="float-added-name">Товар добавлен в корзину</p>
+      <p class="cart-float-sub">В корзине: <strong id="float-cart-total">0 ₽</strong></p>
+    </div>
+    <a class="cart-float-cta" href="cart.html">
+      <span>В корзину</span>
+      <b>→</b>
+    </a>
+    <button class="cart-float-close" type="button" id="close-float-popup" aria-label="Скрыть окно">✕</button>
+  </div>
+
+  <script>
+    (() => {
+      const CART_KEY = "neholst_cart_v1";
+
+      function loadCart() {
+        try {
+          const raw = localStorage.getItem(CART_KEY);
+          return raw ? JSON.parse(raw) : [];
+        } catch {
+          return [];
+        }
+      }
+
+      function saveCart(items) {
+        try {
+          localStorage.setItem(CART_KEY, JSON.stringify(items));
+        } catch {}
+      }
+
+      function parseRub(priceStr) {
+        return Number(String(priceStr || "0").replace(/\D/g, "")) || 0;
+      }
+
+      function formatRub(num) {
+        return `${Number(num || 0).toLocaleString("ru-RU")} ₽`;
+      }
+
+      // Фильтрация карточек витрины
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const cards = document.querySelectorAll(".product-card");
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const filter = btn.dataset.filter;
+          filterBtns.forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+
+          cards.forEach((card) => {
+            const match = filter === "all" || card.dataset.category === filter;
+            card.style.display = match ? "" : "none";
+          });
+        });
+      });
+
+      // Плавающее окошко перехода в корзину
+      const floatPopup = document.getElementById("cart-float-popup");
+      const floatCount = document.getElementById("float-cart-count");
+      const floatName = document.getElementById("float-added-name");
+      const floatTotal = document.getElementById("float-cart-total");
+      const closeFloatBtn = document.getElementById("close-float-popup");
+      let hideFloatTimer = null;
+
+      function updateFloatUI(addedTitle) {
+        const items = loadCart();
+        const totalQty = items.reduce((acc, it) => acc + (it.qty || 1), 0);
+        const totalSum = items.reduce((acc, it) => acc + (it.price || 0) * (it.qty || 1), 0);
+
+        if (floatCount) floatCount.textContent = String(totalQty);
+        if (addedTitle && floatName) {
+          floatName.textContent = `Добавлено: ${addedTitle}`;
+        }
+        if (floatTotal) floatTotal.textContent = formatRub(totalSum);
+      }
+
+      function showCartPopup(addedTitle) {
+        updateFloatUI(addedTitle);
+        floatPopup?.classList.add("is-visible");
+        window.clearTimeout(hideFloatTimer);
+        hideFloatTimer = window.setTimeout(() => {
+          floatPopup?.classList.remove("is-visible");
+        }, 7000);
+      }
+
+      closeFloatBtn?.addEventListener("click", () => {
+        floatPopup?.classList.remove("is-visible");
+      });
+
+      // Добавление в корзину с витрины
+      document.querySelectorAll(".buy-btn").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+
+          const title = btn.dataset.product || "Товар НЕхолст";
+          const price = parseRub(btn.dataset.price);
+          const card = btn.closest(".product-card");
+          const img = card?.querySelector("img")?.getAttribute("src") || "";
+          const metaTop = card?.querySelector(".product-meta-top span")?.textContent || "DROP №04";
+          const linkHref = card?.querySelector("a.product-link-area")?.getAttribute("href") || "merch.html";
+          const id = `${title}__${metaTop}`;
+
+          const items = loadCart();
+          const existing = items.find((it) => it.id === id);
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            items.push({
+              id,
+              title,
+              meta: metaTop,
+              price,
+              qty: 1,
+              img,
+              url: linkHref
+            });
+          }
+          saveCart(items);
+          showCartPopup(title);
+        });
+      });
+
+      // Если в корзине уже есть товары при открытии страницы — показываем плашку
+      const initialItems = loadCart();
+      if (initialItems.length > 0) {
+        updateFloatUI("");
+        if (floatName) floatName.textContent = "В корзине есть выбранные вещи";
+        floatPopup?.classList.add("is-visible");
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F6F6">
+  <meta name="description" content="НЕхолст — школа стрит-арта. Учимся работать с цветом, формой и городским пространством. От первого скетча до собственной стены.">
+  <title>НЕхолст — школа стрит-арта</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <span id="top" aria-hidden="true"></span>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Главная навигация">
+        <a href="index.html">Главная</a>
+        <a href="pages/events.html">Мероприятия</a>
+        <a href="pages/about.html">О компании</a>
+        <a href="pages/merch.html">Мерч</a>
+        <a href="pages/contact.html">Контакты</a>
+      </nav>
+
+      <a class="header-cta" href="pages/contact.html">
+        <span class="btn-text" data-text="На пробное занятие">На пробное занятие</span>
+        <span class="btn-icon">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-pad" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow reveal">
+            <span class="eyebrow-dot"></span>
+            <span>ШКОЛА СТРИТ-АРТА · ГОРОД КАК ПОЛОТНО</span>
+          </div>
+
+          <h1 class="hero-title reveal" id="hero-title">
+            <span class="title-solid">НЕ</span>
+            <span class="title-outline" data-text="ХОЛСТ">ХОЛСТ</span>
+            <span class="title-mark">—</span>
+          </h1>
+
+          <div class="hero-bottom reveal">
+            <p class="hero-lead">Учимся оставлять<br><span>след</span>, а не просто рисунок.</p>
+            <div class="hero-intro">
+              <p>Открываем язык улиц, приручаем баллончик и превращаем идеи в искусство, которое невозможно не заметить.</p>
+              <a class="round-link" href="pages/about.html" aria-label="Узнать о школе">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-index reveal">
+            <span class="idx-badge">01</span>
+            <i></i>
+            <span class="idx-badge">04</span>
+            <span class="hero-index-caption">ИДЕЯ → ЭСКИЗ → СТЕНА</span>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" data-parallax>
+          <div class="poster-tape poster-tape-top" aria-hidden="true"></div>
+          <div class="hero-image-wrap">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1400&q=85" alt="Яркая абстрактная живопись с крупными цветовыми пятнами" fetchpriority="high">
+            <div class="image-grain" aria-hidden="true"></div>
+            <span class="hero-image-label">MAKE<br>YOUR<br>MARK</span>
+            <span class="hero-image-number">№ 001</span>
+          </div>
+
+          <div class="hero-sticker" aria-label="Твори смелее">
+            <div class="sticker-ring">
+              <span>ТВОРИ</span>
+              <span>СМЕЛЕЕ</span>
+              <b>✳</b>
+            </div>
+          </div>
+
+          <div class="hero-art-caption">
+            <span>НЕправильная школа</span>
+            <span>Основана на любопытстве ↗</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-side-note" aria-hidden="true">NO RULES. JUST ART. // 2026</div>
+    </section>
+
+    <div class="ticker-wrap">
+      <div class="ticker" aria-label="Улица — это пространство для идей">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span>Улица — это пространство для идей</span><b>✳</b><span>Рисуй громче</span><b>✳</b><span>Создавай своё</span><b>✳</b>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span>Улица — это пространство для идей</span><b>✳</b><span>Рисуй громче</span><b>✳</b><span>Создавай своё</span><b>✳</b>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="about section-pad" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-top reveal">
+          <p class="section-kicker">[ 01 — О ШКОЛЕ ]</p>
+          <p class="section-aside">МЕНЬШЕ СТРАХА.<br>БОЛЬШЕ ЦВЕТА.</p>
+        </div>
+
+        <div class="about-layout">
+          <h2 class="section-heading reveal" id="about-title">НЕ учим<br>быть <span>как все.</span></h2>
+          <div class="about-content reveal">
+            <p class="about-lead">Мы — место, где можно пробовать, ошибаться, пачкать руки краской и находить собственный визуальный голос.</p>
+            <p class="body-copy">«НЕхолст» — школа для тех, кому тесно в рамках альбомного листа. Здесь знакомятся с культурой граффити и стрит-арта, учатся думать композицией, работать с цветом и создавать проекты от первого наброска до большой стены.</p>
+            <a class="text-link" href="pages/about.html">Познакомиться со школой <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="about-bottom reveal">
+          <div class="about-stamp">
+            <span>НЕ</span>
+            <span>ПРАВИЛО</span>
+            <b>✳</b>
+          </div>
+
+          <div class="about-photo">
+            <img src="images/process.jpg" alt="Рабочее пространство художника с красками и материалами" loading="lazy">
+            <span class="photo-tag">ПРОЦЕСС ВАЖЕН</span>
+          </div>
+
+          <div class="about-fact">
+            <div class="fact-tag">СТАТИСТИКА</div>
+            <strong>100<span>%</span></strong>
+            <p>практики, эксперимента<br>и поддержки</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="works section-pad" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <div class="section-top reveal">
+          <p class="section-kicker">[ 02 — ГАЛЕРЕЯ ]</p>
+          <p class="section-aside">СДЕЛАНО УЧЕНИКАМИ.<br>ОСТАЁТСЯ В ГОРОДЕ.</p>
+        </div>
+        <div class="works-heading-row reveal">
+          <h2 class="section-heading" id="works-title">Работы<br><span>без рамок.</span></h2>
+          <p class="works-note">Каждая работа — чей-то первый шаг, смелая идея или эксперимент, который стал больше, чем просто урок.</p>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card work-card-large reveal" tabindex="0" role="button" aria-label="Открыть работу: Цвет — это голос">
+            <div class="work-image work-image-one">
+              <img src="images/work-1.jpg" alt="Яркая художественная работа в экспрессивной манере" loading="lazy">
+              <span class="work-number">01 / WALL ART</span>
+              <span class="work-overlay" aria-hidden="true"><b>↗</b></span>
+            </div>
+            <div class="work-meta"><h3>Цвет — это голос</h3><span>МАРИЯ, 16 ЛЕТ</span></div>
+          </article>
+
+          <article class="work-card work-card-tall reveal" tabindex="0" role="button" aria-label="Открыть работу: Свой ритм">
+            <div class="work-image work-image-two">
+              <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=1000&q=85" alt="Современное искусство и живопись в галерейном пространстве" loading="lazy">
+              <span class="work-number">02 / COMPOSITION</span>
+              <span class="work-overlay" aria-hidden="true"><b>↗</b></span>
+            </div>
+            <div class="work-meta"><h3>Красота в глазах смотрящего</h3><span>АРТЁМ, 14 ЛЕТ</span></div>
+          </article>
+
+          <article class="work-card work-card-wide reveal" tabindex="0" role="button" aria-label="Открыть работу: Смелость быть ярким">
+            <div class="work-image work-image-three">
+              <img src="images/work-2.jpg" alt="Абстрактная композиция из насыщенных красок" loading="lazy">
+              <span class="work-number">03 / EXPERIMENT</span>
+              <span class="work-overlay" aria-hidden="true"><b>↗</b></span>
+            </div>
+            <div class="work-meta"><h3>Смелость быть ярким</h3><span>КОМАНДНЫЙ ПРОЕКТ</span></div>
+          </article>
+
+          <article class="work-card work-card-small reveal" tabindex="0" role="button" aria-label="Открыть работу: Черновик будущего">
+            <div class="work-image work-image-four">
+              <img src="images/work-3.jpg" alt="Абстрактная живопись с динамичными мазками" loading="lazy">
+              <span class="work-number">04 / SKETCH</span>
+              <span class="work-overlay" aria-hidden="true"><b>↗</b></span>
+            </div>
+            <div class="work-meta"><h3>Черновик будущего</h3><span>НИКА, 13 ЛЕТ</span></div>
+          </article>
+        </div>
+
+        <div class="works-footer reveal">
+          <span>ЭТО ТОЛЬКО НАЧАЛО</span>
+          <a class="circle-arrow" href="pages/contact.html" aria-label="Создать свою работу"><span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses section-pad" id="courses" aria-labelledby="courses-title">
+      <div class="container">
+        <div class="section-top section-top-light reveal">
+          <p class="section-kicker">[ 03 — НАПРАВЛЕНИЯ ]</p>
+          <p class="section-aside">ТВОЙ ТЕМП.<br>ТВОЙ МАРШРУТ.</p>
+        </div>
+        <div class="courses-heading reveal">
+          <h2 class="section-heading" id="courses-title">Найди свой<br><span>формат.</span></h2>
+          <p>Неважно, держал ли ты баллончик впервые или уже видишь стены как холсты. Начинаем с твоего уровня и интереса.</p>
+        </div>
+
+        <div class="course-list">
+          <article class="course-card reveal">
+            <div class="course-index">01</div>
+            <div class="course-main">
+              <h3>Стрит-арт<br>с нуля</h3>
+              <p>Первый скетч, базовые техники, цвет и композиция. Без опыта — нормально.</p>
+            </div>
+            <div class="course-details">
+              <span>12+ ЛЕТ</span>
+              <span>4 НЕДЕЛИ</span>
+            </div>
+            <a href="pages/contact.html" class="course-arrow" aria-label="Записаться на курс Стрит-арт с нуля">↗</a>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-index">02</div>
+            <div class="course-main">
+              <h3>Граффити<br>лаборатория</h3>
+              <p>Буквы, шрифты, динамика линий и работа с аэрозольной краской.</p>
+            </div>
+            <div class="course-details">
+              <span>14+ ЛЕТ</span>
+              <span>6 НЕДЕЛЬ</span>
+            </div>
+            <a href="pages/contact.html" class="course-arrow" aria-label="Записаться на курс Граффити лаборатория">↗</a>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-index">03</div>
+            <div class="course-main">
+              <h3>Своя<br>стена</h3>
+              <p>Командный проект: от концепции и эскиза до большой коллективной работы.</p>
+            </div>
+            <div class="course-details">
+              <span>16+ ЛЕТ</span>
+              <span>ПРОЕКТ</span>
+            </div>
+            <a href="pages/contact.html" class="course-arrow" aria-label="Записаться на курс Своя стена">↗</a>
+          </article>
+        </div>
+
+        <div class="courses-bottom reveal">
+          <span>НЕ ЗНАЕШЬ, С ЧЕГО НАЧАТЬ?</span>
+          <a href="pages/contact.html">Подберём направление <b>↗</b></a>
+        </div>
+      </div>
+      <span class="courses-ghost" aria-hidden="true">GO!</span>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="section-kicker">[ 04 — СТАРТ ]</p>
+          <h2 class="section-heading" id="contact-title">Готов<br>оставить <span>след?</span></h2>
+          <p class="contact-lead">Заполни короткую форму — расскажем, как всё устроено, поможем выбрать курс и пригласим на знакомство.</p>
+          <div class="contact-note">
+            <span class="contact-note-icon">✳</span>
+            <span>Первое знакомство — без<br>обязательств и лишнего пафоса.</span>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="signup-form" novalidate>
+          <div class="form-heading">
+            <span>ЗАЯВКА НА ОБУЧЕНИЕ</span>
+            <span>№ 001</span>
+          </div>
+
+          <label class="field">
+            <span>Как к тебе обращаться?</span>
+            <input type="text" name="name" placeholder="Твоё имя" autocomplete="name" required minlength="2" aria-describedby="name-error">
+            <span class="field-error" id="name-error" aria-live="polite"></span>
+          </label>
+
+          <label class="field">
+            <span>Твой телефон или e-mail</span>
+            <input type="text" name="contact" placeholder="Где тебя найти?" autocomplete="email" required aria-describedby="contact-error">
+            <span class="field-error" id="contact-error" aria-live="polite"></span>
+          </label>
+
+          <label class="field">
+            <span>Что интересно?</span>
+            <select name="course" required aria-describedby="course-error">
+              <option value="" disabled selected>Выбери направление</option>
+              <option>Стрит-арт с нуля</option>
+              <option>Граффити лаборатория</option>
+              <option>Своя стена</option>
+              <option>Пока не определился(ась)</option>
+            </select>
+            <span class="field-error" id="course-error" aria-live="polite"></span>
+          </label>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span>Согласен(на) на обработку персональных данных</span>
+          </label>
+
+          <button class="submit-button" type="submit">
+            <span>Оставить заявку</span>
+            <b>↗</b>
+          </button>
+
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <p class="form-footnote">Нажимая на кнопку, ты отправляешь заявку на обратную связь.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+      <p>НЕ жди вдохновения.<br>Создавай его сам.</p>
+      <a class="back-top" href="#top">НАВЕРХ <span>↑</span></a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> НЕХОЛСТ</span>
+      <span>СДЕЛАНО С ЛЮБОВЬЮ К УЛИЦАМ ✳</span>
+      <a href="mailto:hello@neholst.ru">HELLO@NEHOLST.RU</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox для просмотра работ -->
+  <div class="lightbox" id="work-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-panel">
+      <button class="lightbox-close" type="button" aria-label="Закрыть просмотр">✕</button>
+      <div class="lightbox-media">
+        <img src="" alt="" id="lightbox-img">
+      </div>
+      <div class="lightbox-info">
+        <span class="lightbox-tag" id="lightbox-tag"></span>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-author"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="form-toast" role="status" aria-live="polite"></div>
+</body>
+</html>

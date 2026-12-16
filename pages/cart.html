@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F6F6">
+  <meta name="description" content="Корзина и оплата мерча школы стрит-арта НЕхолст — доставка по России и онлайн-оплата картой.">
+  <title>Корзина и оплата — Мерч НЕхолст</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/cart.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <span id="top" aria-hidden="true"></span>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="../index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Главная навигация">
+        <a href="../index.html">Главная</a>
+        <a href="events.html">Мероприятия</a>
+        <a href="about.html">О компании</a>
+        <a href="merch.html">Мерч</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+
+      <a class="header-cta" href="merch.html">
+        <span class="btn-text" data-text="В каталог мерча">В каталог мерча</span>
+        <span class="btn-icon">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="checkout-page section-pad" aria-labelledby="cart-page-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="checkout-topbar reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>НЕХОЛСТ STORE · ОФОРМЛЕНИЕ ЗАКАЗА</span>
+          </div>
+
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="../index.html">Главная</a>
+            <span>/</span>
+            <a href="merch.html">Мерч</a>
+            <span>/</span>
+            <span aria-current="page">Корзина и оплата</span>
+          </nav>
+        </div>
+
+        <h1 class="checkout-main-title reveal" id="cart-page-title">
+          Твой <span>дроп</span><br>к отправке.
+        </h1>
+
+        <div class="checkout-layout">
+          <!-- ЛЕВАЯ КОЛОНКА: КОРЗИНА -->
+          <div class="cart-column reveal">
+            <div class="cart-box">
+              <div class="box-header">
+                <div>
+                  <span class="box-kicker">[ 01 — КОРЗИНА ]</span>
+                  <h2>Выбранные товары</h2>
+                </div>
+                <span class="items-badge" id="cart-count-badge">0 позиций</span>
+              </div>
+
+              <div class="cart-items-list" id="cart-items-list" aria-live="polite"></div>
+
+              <div class="cart-empty" id="cart-empty" hidden>
+                <p>В корзине пока пусто — выбери что-нибудь из нового дропа.</p>
+                <a class="text-link" href="merch.html">Перейти в витрину <span>↗</span></a>
+              </div>
+
+              <div class="promo-row">
+                <label class="promo-field" for="promo-input">
+                  <span class="sr-only">Промокод</span>
+                  <input type="text" id="promo-input" placeholder="Промокод (например: NEHOLST15)">
+                </label>
+                <button class="promo-btn" type="button" id="apply-promo-btn">Применить</button>
+              </div>
+              <p class="promo-status" id="promo-status" aria-live="polite"></p>
+
+              <div class="cart-totals">
+                <div class="total-line">
+                  <span>Товары (<span id="total-qty">0</span> шт.)</span>
+                  <strong id="subtotal-price">0 ₽</strong>
+                </div>
+                <div class="total-line" id="discount-line" hidden>
+                  <span>Скидка по промокоду (15%)</span>
+                  <strong class="discount-val" id="discount-price">−0 ₽</strong>
+                </div>
+                <div class="total-line">
+                  <span>Доставка по России</span>
+                  <strong id="delivery-price">390 ₽</strong>
+                </div>
+                <div class="total-line total-final">
+                  <span>К оплате</span>
+                  <strong id="grand-total-price">0 ₽</strong>
+                </div>
+              </div>
+            </div>
+
+            <a class="continue-shopping" href="merch.html">
+              <span>← Добавить ещё вещи из каталога</span>
+            </a>
+          </div>
+
+          <!-- ПРАВАЯ КОЛОНКА: ДОСТАВКА ПО РФ И БАНКОВСКАЯ КАРТА -->
+          <div class="payment-column reveal">
+            <form class="payment-ticket" id="checkout-payment-form" novalidate>
+              <div class="box-header">
+                <div>
+                  <span class="box-kicker">[ 02 — ДОСТАВКА ПО РФ ]</span>
+                  <h2>Куда везти заказ?</h2>
+                </div>
+                <span class="ticket-num">№ 2026</span>
+              </div>
+
+              <div class="delivery-methods" role="radiogroup" aria-label="Способ доставки">
+                <label class="delivery-option is-selected">
+                  <input type="radio" name="deliveryMethod" value="390" data-label="СДЭК до пункта выдачи" checked>
+                  <div>
+                    <strong>СДЭК (ПВЗ)</strong>
+                    <span>2–5 дней по РФ</span>
+                  </div>
+                  <b>390 ₽</b>
+                </label>
+
+                <label class="delivery-option">
+                  <input type="radio" name="deliveryMethod" value="650" data-label="Курьер до двери">
+                  <div>
+                    <strong>Курьер</strong>
+                    <span>До двери</span>
+                  </div>
+                  <b>650 ₽</b>
+                </label>
+
+                <label class="delivery-option">
+                  <input type="radio" name="deliveryMethod" value="0" data-label="Самовывоз из студии">
+                  <div>
+                    <strong>Студия</strong>
+                    <span>Самовывоз</span>
+                  </div>
+                  <b>0 ₽</b>
+                </label>
+              </div>
+
+              <div class="form-grid-2">
+                <label class="field">
+                  <span>ФИО получателя *</span>
+                  <input type="text" name="fullName" placeholder="Иванов Артём Сергеевич" required minlength="3">
+                  <span class="field-error"></span>
+                </label>
+
+                <label class="field">
+                  <span>Телефон *</span>
+                  <input type="tel" name="phone" placeholder="+7 (999) 123-45-67" required>
+                  <span class="field-error"></span>
+                </label>
+              </div>
+
+              <div class="form-grid-2">
+                <label class="field">
+                  <span>E-mail для чека *</span>
+                  <input type="email" name="email" placeholder="artem@example.ru" required>
+                  <span class="field-error"></span>
+                </label>
+
+                <label class="field" id="city-field">
+                  <span>Город доставки *</span>
+                  <input type="text" name="city" placeholder="Москва, Санкт-Петербург, Казань..." required>
+                  <span class="field-error"></span>
+                </label>
+              </div>
+
+              <label class="field" id="address-field">
+                <span>Адрес ПВЗ СДЭК или улица, дом, квартира *</span>
+                <input type="text" name="address" placeholder="ул. Большая Новодмитровская, 36 (ПВЗ СДЭК)" required>
+                <span class="field-error"></span>
+              </label>
+
+              <label class="field">
+                <span>Комментарий к заказу</span>
+                <input type="text" name="comment" placeholder="Например: ник в Telegram для связи или код домофона">
+              </label>
+
+              <div class="ticket-divider" aria-hidden="true">
+                <span>ОПЛАТА КАРТОЙ ОНЛАЙН</span>
+              </div>
+
+              <div class="bank-card-wrapper">
+                <div class="bank-card">
+                  <div class="bank-card-top">
+                    <span class="card-chip" aria-hidden="true"></span>
+                    <span class="card-brand" id="card-brand-badge">МИР / VISA / MC</span>
+                  </div>
+
+                  <div class="card-number-group">
+                    <label for="card-number">НОМЕР КАРТЫ</label>
+                    <input
+                      type="text"
+                      id="card-number"
+                      name="cardNumber"
+                      inputmode="numeric"
+                      autocomplete="cc-number"
+                      placeholder="0000 0000 0000 0000"
+                      maxlength="19"
+                      required
+                    >
+                  </div>
+
+                  <div class="bank-card-bottom">
+                    <div class="card-holder-group">
+                      <label for="card-holder">ДЕРЖАТЕЛЬ КАРТЫ</label>
+                      <input
+                        type="text"
+                        id="card-holder"
+                        name="cardHolder"
+                        autocomplete="cc-name"
+                        placeholder="ARTEM IVANOV"
+                        required
+                      >
+                    </div>
+
+                    <div class="card-expiry-group">
+                      <label for="card-expiry">СРОК</label>
+                      <input
+                        type="text"
+                        id="card-expiry"
+                        name="cardExpiry"
+                        inputmode="numeric"
+                        autocomplete="cc-exp"
+                        placeholder="ММ/ГГ"
+                        maxlength="5"
+                        required
+                      >
+                    </div>
+
+                    <div class="card-cvc-group">
+                      <label for="card-cvc">CVC</label>
+                      <input
+                        type="password"
+                        id="card-cvc"
+                        name="cardCvc"
+                        inputmode="numeric"
+                        autocomplete="cc-csc"
+                        placeholder="•••"
+                        maxlength="3"
+                        required
+                      >
+                    </div>
+                  </div>
+                </div>
+                <p class="card-error-msg" id="card-error-msg" aria-live="polite"></p>
+              </div>
+
+              <label class="consent">
+                <input type="checkbox" name="consent" required>
+                <span>Согласен(на) с условиями оферты, доставки и обработкой персональных данных</span>
+              </label>
+
+              <button class="submit-button pay-submit-btn" type="submit" id="pay-submit-btn">
+                <span id="pay-btn-text">Оплатить 0 ₽</span>
+                <b>↗</b>
+              </button>
+
+              <p class="secure-footnote">🔒 Безопасная оплата с мгновенным чеком на почту</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="../index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+      <p>НЕ жди вдохновения.<br>Создавай его сам.</p>
+      <a class="back-top" href="#top">НАВЕРХ <span>↑</span></a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> НЕХОЛСТ</span>
+      <span>СДЕЛАНО С ЛЮБОВЬЮ К УЛИЦАМ ✳</span>
+      <a href="mailto:hello@neholst.ru">HELLO@NEHOLST.RU</a>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО УСПЕШНОЙ ОПЛАТЫ -->
+  <div class="lightbox" id="success-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="success-title">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-panel success-panel">
+      <button class="lightbox-close" type="button" aria-label="Закрыть окно">✕</button>
+      <div class="success-badge">ОПЛАЧЕНО ✳</div>
+      <h3 class="success-title" id="success-title">Заказ №NH-4821 принят!</h3>
+      <p class="success-text" id="success-text">
+        Чек и трек-номер отправления придут на указанный e-mail. Спасибо, что поддерживаешь уличную культуру вместе с «НЕхолстом»!
+      </p>
+      <a class="submit-button" href="merch.html">
+        <span>Вернуться в витрину</span>
+        <b>↗</b>
+      </a>
+    </div>
+  </div>
+
+  <div class="toast" id="form-toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const CART_KEY = "neholst_cart_v1";
+
+      function loadCartFromStorage() {
+        try {
+          const raw = localStorage.getItem(CART_KEY);
+          if (raw !== null) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) return parsed;
+          }
+        } catch {}
+
+        // Стартовый демо-набор, если корзину открыли напрямую
+        return [
+          {
+            id: "hoodie-01",
+            title: "Толстовка «НЕ ПРАВИЛО»",
+            meta: "Цвет: Графитовый бетон · Размер: M",
+            price: 5900,
+            qty: 1,
+            img: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=300&q=80",
+            url: "product.html"
+          },
+          {
+            id: "tshirt-02",
+            title: "Футболка «SPRAY TAG»",
+            meta: "Цвет: Бумажный белый · Размер: L",
+            price: 2900,
+            qty: 1,
+            img: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=300&q=80",
+            url: "tshirt.html"
+          }
+        ];
+      }
+
+      function saveCartToStorage(items) {
+        try {
+          localStorage.setItem(CART_KEY, JSON.stringify(items));
+        } catch {}
+      }
+
+      let cartItems = loadCartFromStorage();
+      let promoDiscount = 0;
+      let deliveryCost = 390;
+
+      const listNode = document.getElementById("cart-items-list");
+      const emptyNode = document.getElementById("cart-empty");
+      const countBadge = document.getElementById("cart-count-badge");
+      const totalQtyNode = document.getElementById("total-qty");
+      const subtotalNode = document.getElementById("subtotal-price");
+      const discountLine = document.getElementById("discount-line");
+      const discountNode = document.getElementById("discount-price");
+      const deliveryNode = document.getElementById("delivery-price");
+      const grandTotalNode = document.getElementById("grand-total-price");
+      const payBtnText = document.getElementById("pay-btn-text");
+      const paySubmitBtn = document.getElementById("pay-submit-btn");
+
+      function formatRub(num) {
+        return `${num.toLocaleString("ru-RU")} ₽`;
+      }
+
+      function pluralItems(n) {
+        const mod10 = n % 10;
+        const mod100 = n % 100;
+        if (mod10 === 1 && mod100 !== 11) return `${n} позиция`;
+        if (mod10 >= 2 && mod10 <= 4 && (mod100 < 10 || mod100 >= 20)) return `${n} позиции`;
+        return `${n} позиций`;
+      }
+
+      function renderCart() {
+        saveCartToStorage(cartItems);
+        if (!listNode) return;
+        listNode.innerHTML = "";
+
+        const hasItems = cartItems.length > 0;
+        if (emptyNode) emptyNode.hidden = hasItems;
+        if (paySubmitBtn) paySubmitBtn.disabled = !hasItems;
+
+        let totalQty = 0;
+        let subtotal = 0;
+
+        cartItems.forEach((item, index) => {
+          totalQty += item.qty;
+          subtotal += item.price * item.qty;
+
+          const row = document.createElement("article");
+          row.className = "cart-item";
+          row.innerHTML = `
+            <a class="cart-item-img" href="${item.url || "merch.html"}">
+              <img src="${item.img}" alt="${item.title}">
+            </a>
+            <div class="cart-item-info">
+              <div class="cart-item-top">
+                <h3><a href="${item.url || "merch.html"}">${item.title}</a></h3>
+                <button class="remove-item-btn" type="button" data-index="${index}" aria-label="Удалить ${item.title}">✕</button>
+              </div>
+              <p class="cart-item-meta">${item.meta}</p>
+              <div class="cart-item-bottom">
+                <div class="mini-qty">
+                  <button type="button" data-action="dec" data-index="${index}" aria-label="Уменьшить">−</button>
+                  <span>${item.qty}</span>
+                  <button type="button" data-action="inc" data-index="${index}" aria-label="Увеличить">+</button>
+                </div>
+                <strong class="cart-item-sum">${formatRub(item.price * item.qty)}</strong>
+              </div>
+            </div>
+          `;
+          listNode.appendChild(row);
+        });
+
+        const discountAmount = Math.round(subtotal * promoDiscount);
+        const currentDelivery = hasItems ? deliveryCost : 0;
+        const grandTotal = Math.max(0, subtotal - discountAmount + currentDelivery);
+
+        if (countBadge) countBadge.textContent = pluralItems(cartItems.length);
+        if (totalQtyNode) totalQtyNode.textContent = String(totalQty);
+        if (subtotalNode) subtotalNode.textContent = formatRub(subtotal);
+
+        if (discountLine && discountNode) {
+          discountLine.hidden = discountAmount === 0;
+          discountNode.textContent = `−${formatRub(discountAmount)}`;
+        }
+
+        if (deliveryNode) {
+          deliveryNode.textContent = currentDelivery === 0 ? "Бесплатно (0 ₽)" : formatRub(currentDelivery);
+        }
+
+        if (grandTotalNode) grandTotalNode.textContent = formatRub(grandTotal);
+        if (payBtnText) {
+          payBtnText.textContent = hasItems ? `Оплатить ${formatRub(grandTotal)}` : "Корзина пуста";
+        }
+      }
+
+      listNode?.addEventListener("click", (e) => {
+        const btn = e.target.closest("button");
+        if (!btn) return;
+        const idx = Number(btn.dataset.index);
+        if (Number.isNaN(idx) || !cartItems[idx]) return;
+
+        if (btn.classList.contains("remove-item-btn")) {
+          cartItems.splice(idx, 1);
+          renderCart();
+          return;
+        }
+
+        const action = btn.dataset.action;
+        if (action === "inc" && cartItems[idx].qty < 10) {
+          cartItems[idx].qty += 1;
+        } else if (action === "dec") {
+          if (cartItems[idx].qty > 1) {
+            cartItems[idx].qty -= 1;
+          } else {
+            cartItems.splice(idx, 1);
+          }
+        }
+        renderCart();
+      });
+
+      const promoInput = document.getElementById("promo-input");
+      const promoStatus = document.getElementById("promo-status");
+      document.getElementById("apply-promo-btn")?.addEventListener("click", () => {
+        const code = (promoInput?.value || "").trim().toUpperCase();
+        if (code === "NEHOLST15" || code === "НЕХОЛСТ15") {
+          promoDiscount = 0.15;
+          promoStatus.textContent = "✳ Промокод применён! Скидка ученика 15% активирована.";
+          promoStatus.className = "promo-status is-ok";
+        } else {
+          promoDiscount = 0;
+          promoStatus.textContent = "Промокод не найден. Попробуй NEHOLST15.";
+          promoStatus.className = "promo-status is-err";
+        }
+        renderCart();
+      });
+
+      const deliveryRadios = document.querySelectorAll('input[name="deliveryMethod"]');
+      const cityField = document.getElementById("city-field");
+      const addressField = document.getElementById("address-field");
+
+      deliveryRadios.forEach((radio) => {
+        radio.addEventListener("change", () => {
+          document.querySelectorAll(".delivery-option").forEach((el) => el.classList.remove("is-selected"));
+          radio.closest(".delivery-option")?.classList.add("is-selected");
+          deliveryCost = Number(radio.value) || 0;
+
+          const isPickup = deliveryCost === 0;
+          if (cityField) cityField.style.display = isPickup ? "none" : "";
+          if (addressField) addressField.style.display = isPickup ? "none" : "";
+          const cityInput = cityField?.querySelector("input");
+          const addrInput = addressField?.querySelector("input");
+          if (cityInput) cityInput.required = !isPickup;
+          if (addrInput) addrInput.required = !isPickup;
+
+          renderCart();
+        });
+      });
+
+      const cardNumberInput = document.getElementById("card-number");
+      const cardBrandBadge = document.getElementById("card-brand-badge");
+      const cardExpiryInput = document.getElementById("card-expiry");
+      const cardHolderInput = document.getElementById("card-holder");
+      const cardCvcInput = document.getElementById("card-cvc");
+
+      cardNumberInput?.addEventListener("input", () => {
+        const digits = cardNumberInput.value.replace(/\D/g, "").slice(0, 16);
+        cardNumberInput.value = digits.replace(/(\d{4})(?=\d)/g, "$1 ");
+
+        if (cardBrandBadge) {
+          if (digits.startsWith("2")) cardBrandBadge.textContent = "МИР";
+          else if (digits.startsWith("4")) cardBrandBadge.textContent = "VISA";
+          else if (digits.startsWith("5")) cardBrandBadge.textContent = "MASTERCARD";
+          else cardBrandBadge.textContent = "МИР / VISA / MC";
+        }
+      });
+
+      cardExpiryInput?.addEventListener("input", () => {
+        let digits = cardExpiryInput.value.replace(/\D/g, "").slice(0, 4);
+        if (digits.length >= 3) {
+          digits = `${digits.slice(0, 2)}/${digits.slice(2)}`;
+        }
+        cardExpiryInput.value = digits;
+      });
+
+      cardHolderInput?.addEventListener("input", () => {
+        cardHolderInput.value = cardHolderInput.value.toUpperCase();
+      });
+
+      cardCvcInput?.addEventListener("input", () => {
+        cardCvcInput.value = cardCvcInput.value.replace(/\D/g, "").slice(0, 3);
+      });
+
+      const paymentForm = document.getElementById("checkout-payment-form");
+      const cardErrorMsg = document.getElementById("card-error-msg");
+      const successModal = document.getElementById("success-modal");
+
+      paymentForm?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (cartItems.length === 0) return;
+
+        let isValid = true;
+        cardErrorMsg.textContent = "";
+
+        paymentForm.querySelectorAll(".field input[required]").forEach((input) => {
+          const field = input.closest(".field");
+          const err = field?.querySelector(".field-error");
+          if (!input.value.trim()) {
+            isValid = false;
+            field?.classList.add("is-invalid");
+            if (err) err.textContent = "Заполни это поле.";
+          } else {
+            field?.classList.remove("is-invalid");
+            if (err) err.textContent = "";
+          }
+        });
+
+        const cardDigits = (cardNumberInput?.value || "").replace(/\D/g, "");
+        const expiryVal = cardExpiryInput?.value || "";
+        const cvcVal = cardCvcInput?.value || "";
+
+        if (cardDigits.length < 16 || expiryVal.length < 5 || cvcVal.length < 3 || !cardHolderInput?.value.trim()) {
+          isValid = false;
+          cardErrorMsg.textContent = "Проверь реквизиты банковской карты (16 цифр, срок ММ/ГГ, держатель и CVC).";
+        }
+
+        const consentBox = paymentForm.querySelector('input[name="consent"]');
+        if (!consentBox?.checked) {
+          isValid = false;
+          cardErrorMsg.textContent = cardErrorMsg.textContent || "Подтверди согласие с условиями заказа.";
+        }
+
+        if (!isValid) return;
+
+        // Очищаем корзину после успешной оплаты
+        cartItems = [];
+        renderCart();
+
+        if (successModal) {
+          successModal.classList.add("is-open");
+          successModal.setAttribute("aria-hidden", "false");
+          document.body.classList.add("lightbox-open");
+        }
+      });
+
+      successModal?.querySelectorAll(".lightbox-close, .lightbox-backdrop").forEach((el) => {
+        el.addEventListener("click", () => {
+          successModal.classList.remove("is-open");
+          successModal.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("lightbox-open");
+        });
+      });
+
+      renderCart();
+    })();
+  </script>
+</body>
+</html>
