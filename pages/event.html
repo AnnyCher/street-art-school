@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F6F6">
+  <meta name="description" content="Подробная информация о мероприятии школы НЕхолст: дата, время, место, программа, фото прошлых лет и запись.">
+  <title>Карточка мероприятия — НЕхолст | школа стрит-арта</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/event.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+  <span id="top" aria-hidden="true"></span>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="../index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Главная навигация">
+        <a href="../index.html">Главная</a>
+        <a href="events.html" class="is-current">Мероприятия</a>
+        <a href="about.html">О компании</a>
+        <a href="merch.html">Мерч</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+
+      <a class="header-cta" href="events.html">
+        <span class="btn-text" data-text="Все события">Все события</span>
+        <span class="btn-icon">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="event-detail-hero section-pad" aria-labelledby="event-detail-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="event-detail-topbar reveal">
+          <a class="back-pill-btn" href="events.html">← Все мероприятия</a>
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="../index.html">Главная</a>
+            <span>/</span>
+            <a href="events.html">Мероприятия</a>
+            <span>/</span>
+            <span aria-current="page" id="breadcrumb-event-title">НЕхолст Fest: Весна на бетоне</span>
+          </nav>
+        </div>
+
+        <div class="event-detail-grid">
+          <div class="event-detail-main reveal">
+            <div class="event-tags-row">
+              <span class="section-kicker" id="event-format-tag">[ ФЕСТИВАЛЬ ]</span>
+              <span class="event-status-pill" id="event-seats-pill">● ОТКРЫТА РЕГИСТРАЦИЯ</span>
+            </div>
+
+            <h1 class="event-detail-title" id="event-detail-title">НЕхолст Fest:<br><span>Весна на бетоне</span></h1>
+            <p class="event-detail-lead" id="event-detail-lead">
+              Двухдневный фестиваль уличного искусства на базе школы «НЕхолст». Собираем команды и одиночных авторов для работы над общим муралом, разборов эскизов и живого обмена опытом.
+            </p>
+
+            <div class="event-info-cards">
+              <div class="info-tile">
+                <span>ДАТА</span>
+                <strong id="event-date-val">24–25 апреля 2026</strong>
+              </div>
+              <div class="info-tile tile-cyan">
+                <span>ВРЕМЯ</span>
+                <strong id="event-time-val">12:00 – 20:00</strong>
+              </div>
+              <div class="info-tile tile-pink">
+                <span>МЕСТО ПРОВЕДЕНИЯ</span>
+                <strong id="event-place-val">Арт-двор «НЕхолст», ул. Б. Новодмитровская, 36</strong>
+              </div>
+            </div>
+          </div>
+
+          <aside class="event-booking-box reveal" aria-label="Запись на мероприятие">
+            <div class="booking-box-top">
+              <span>СТОИМОСТЬ УЧАСТИЯ</span>
+              <strong id="event-price-val">1 500 ₽</strong>
+            </div>
+            <p class="booking-box-note" id="event-include-val">
+              В стоимость входит доступ на оба дня, базовый набор красок и кэпов, защитные перчатки и чай/кофе в зоне отдыха.
+            </p>
+            <a class="submit-button" id="register-cta-btn" href="event-register.html?event=fest-wall-2026">
+              <span>Записаться</span>
+              <b>↗</b>
+            </a>
+            <span class="booking-foot-hint">Нажав «Записаться», вы перейдёте к форме регистрации и оплаты</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОДРОБНАЯ ПРОГРАММА -->
+    <section class="program-section section-pad" aria-labelledby="program-title">
+      <div class="container">
+        <div class="section-top reveal">
+          <p class="section-kicker">[ 01 — ПОДРОБНАЯ ПРОГРАММА ]</p>
+          <p class="section-aside">РАСПИСАНИЕ ДНЯ<br>И КЛЮЧЕВЫЕ БЛОКИ.</p>
+        </div>
+
+        <h2 class="section-heading reveal" id="program-title" style="padding-top: 36px;">Программа<br><span>события.</span></h2>
+
+        <div class="program-list" id="program-list">
+          <div class="program-row reveal">
+            <span class="program-time">12:00</span>
+            <div>
+              <h3>Сбор участников, знакомство и раздача материалов</h3>
+              <p>Получение бейджей, инструктаж по технике безопасности на площадке и распределение стен и зон работы.</p>
+            </div>
+          </div>
+
+          <div class="program-row reveal">
+            <span class="program-time">13:30</span>
+            <div>
+              <h3>Старт росписи и кураторские сессии</h3>
+              <p>Перенос эскизов на поверхность, работа с цветом, фактурой и композицией под сопровождение наставников школы.</p>
+            </div>
+          </div>
+
+          <div class="program-row reveal">
+            <span class="program-time">16:30</span>
+            <div>
+              <h3>Скетч-сессия и открытый разговор о городском пространстве</h3>
+              <p>Практический блок по быстрой графике и обсуждение того, как согласовывать и реализовывать уличные проекты.</p>
+            </div>
+          </div>
+
+          <div class="program-row reveal">
+            <span class="program-time">18:30</span>
+            <div>
+              <h3>Финальный обход стен, съёмка и общий кадр</h3>
+              <p>Подводим итоги дня, фотографируем готовые фрагменты и обмениваемся контактами.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФОТОГРАФИИ С ПРОШЛЫХ ЛЕТ -->
+    <section class="archive-section section-pad" aria-labelledby="archive-title">
+      <div class="container">
+        <div class="section-top reveal">
+          <p class="section-kicker">[ 02 — ФОТОГРАФИИ С ПРОШЛЫХ ЛЕТ ]</p>
+          <p class="section-aside">АРХИВ ПРОШЛЫХ СЕЗОНОВ.<br>НАЖМИТЕ НА КАДР ДЛЯ УВЕЛИЧЕНИЯ.</p>
+        </div>
+
+        <h2 class="section-heading reveal" id="archive-title" style="padding-top: 36px;">Как это было<br><span>раньше.</span></h2>
+
+        <div class="archive-grid">
+          <button class="archive-photo reveal" type="button" data-full="../images/archive-fest-1.jpg" data-cap="Роспись кирпичной стены · Архив 2025">
+            <img src="../images/archive-fest-1.jpg" alt="Роспись кирпичной стены с прошлых мероприятий" loading="lazy">
+            <span>АРХИВ 2025 · СТЕНА</span>
+          </button>
+
+          <button class="archive-photo reveal" type="button" data-full="../images/archive-fest-2.jpg" data-cap="Цветовые эксперименты участников · Архив 2025">
+            <img src="../images/archive-fest-2.jpg" alt="Цветовые эксперименты с прошлых встреч" loading="lazy">
+            <span>АРХИВ 2025 · ЦВЕТ</span>
+          </button>
+
+          <button class="archive-photo reveal" type="button" data-full="../images/archive-fest-3.jpg" data-cap="Коллективная композиция · Архив 2024">
+            <img src="../images/archive-fest-3.jpg" alt="Коллективная работа с прошлого сезона" loading="lazy">
+            <span>АРХИВ 2024 · КОМАНДА</span>
+          </button>
+
+          <button class="archive-photo reveal" type="button" data-full="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=1400&q=85" data-cap="Вечерний показ работ · Архив 2024">
+            <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=900&q=85" alt="Вечерний просмотр работ с прошлых лет" loading="lazy">
+            <span>АРХИВ 2024 · ПОКАЗ</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="../index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+      <p>НЕ жди вдохновения.<br>Создавай его сам.</p>
+      <a class="back-top" href="#top">НАВЕРХ <span>↑</span></a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> НЕХОЛСТ</span>
+      <span>СДЕЛАНО С ЛЮБОВЬЮ К УЛИЦАМ ✳</span>
+      <a href="mailto:hello@neholst.ru">HELLO@NEHOLST.RU</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="archive-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-panel">
+      <button class="lightbox-close" type="button" aria-label="Закрыть фото">✕</button>
+      <div class="lightbox-media">
+        <img id="archive-zoom-img" src="" alt="">
+      </div>
+      <div class="lightbox-info">
+        <span class="lightbox-tag">АРХИВ НЕХОЛСТ</span>
+        <h3 id="archive-zoom-cap"></h3>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const EVENTS_DATA = {
+        "fest-wall-2026": {
+          format: "[ ФЕСТИВАЛЬ ]",
+          titleLine1: "НЕхолст Fest:",
+          titleAccent: "Весна на бетоне",
+          lead: "Двухдневный фестиваль уличного искусства на базе школы «НЕхолст». Собираем команды и одиночных авторов для работы над общим муралом, разборов эскизов и живого обмена опытом.",
+          date: "24–25 апреля 2026",
+          time: "12:00 – 20:00",
+          place: "Арт-двор «НЕхолст», ул. Б. Новодмитровская, 36",
+          price: "1 500 ₽",
+          include: "В стоимость входит доступ на оба дня, базовый набор красок и кэпов, защитные перчатки и чай/кофе в зоне отдыха.",
+          registerUrl: "event-register.html?event=fest-wall-2026&title=" + encodeURIComponent("НЕхолст Fest: Весна на бетоне") + "&price=1500"
+        },
+        "stencil-lab": {
+          format: "[ ВОРКШОП ]",
+          titleLine1: "Многослойный трафарет:",
+          titleAccent: "от фото до стены",
+          lead: "Учимся раскладывать изображение на цветовые слои, вырезать точные маски и работать с аэрозолем без подтёков. Подходит тем, кто хочет уверенно делать трафаретную графику.",
+          date: "10 мая 2026",
+          time: "15:00 – 18:30",
+          place: "Студия «НЕхолст», зал №2",
+          price: "2 200 ₽",
+          include: "В стоимость входят заготовки, резаки, краска в баллончиках и респиратор на время практики.",
+          registerUrl: "event-register.html?event=stencil-lab&title=" + encodeURIComponent("Многослойный трафарет: от фото до стены") + "&price=2200"
+        },
+        "lettering-jam": {
+          format: "[ ВОРКШОП ]",
+          titleLine1: "Динамичный леттеринг",
+          titleAccent: "и кэпы",
+          lead: "Практический интенсив по ритму шрифта, пропорциям и смене насадок. Подойдёт тем, кто хочет прокачать шрифтовую композицию и чистоту линий.",
+          date: "18 мая 2026",
+          time: "17:00 – 20:00",
+          place: "Студия «НЕхолст», скетч-зона",
+          price: "1 800 ₽",
+          include: "В стоимость входят маркеры, скетч-листы, тренировочные панели и набор сменных кэпов.",
+          registerUrl: "event-register.html?event=lettering-jam&title=" + encodeURIComponent("Динамичный леттеринг и кэпы") + "&price=1800"
+        },
+        "open-sketch-night": {
+          format: "[ ВСТРЕЧА ]",
+          titleLine1: "Открытый скетч-вечер",
+          titleAccent: "и разбор зинов",
+          lead: "Приноси блокноты, скетчи и самодельные зины. Рисуем в компании преподавателей, пьём чай и обсуждаем идеи для летних проектов.",
+          date: "29 мая 2026",
+          time: "19:00 – 22:00",
+          place: "Студия «НЕхолст», открытая лектория",
+          price: "Бесплатно",
+          include: "Участие бесплатное по предварительной регистрации. С собой можно взять любимые скетчбуки и маркеры.",
+          registerUrl: "event-register.html?event=open-sketch-night&title=" + encodeURIComponent("Открытый скетч-вечер и разбор зинов") + "&price=0"
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id") || "fest-wall-2026";
+      const ev = EVENTS_DATA[id] || EVENTS_DATA["fest-wall-2026"];
+
+      const formatEl = document.getElementById("event-format-tag");
+      const titleEl = document.getElementById("event-detail-title");
+      const crumbEl = document.getElementById("breadcrumb-event-title");
+      const leadEl = document.getElementById("event-detail-lead");
+      const dateEl = document.getElementById("event-date-val");
+      const timeEl = document.getElementById("event-time-val");
+      const placeEl = document.getElementById("event-place-val");
+      const priceEl = document.getElementById("event-price-val");
+      const incEl = document.getElementById("event-include-val");
+      const ctaEl = document.getElementById("register-cta-btn");
+
+      if (formatEl) formatEl.textContent = ev.format;
+      if (titleEl) titleEl.innerHTML = `${ev.titleLine1}<br><span>${ev.titleAccent}</span>`;
+      if (crumbEl) crumbEl.textContent = `${ev.titleLine1} ${ev.titleAccent}`;
+      if (leadEl) leadEl.textContent = ev.lead;
+      if (dateEl) dateEl.textContent = ev.date;
+      if (timeEl) timeEl.textContent = ev.time;
+      if (placeEl) placeEl.textContent = ev.place;
+      if (priceEl) priceEl.textContent = ev.price;
+      if (incEl) incEl.textContent = ev.include;
+      if (ctaEl) ctaEl.href = ev.registerUrl;
+
+      // Лайтбокс фото прошлых лет
+      const modal = document.getElementById("archive-lightbox");
+      const zoomImg = document.getElementById("archive-zoom-img");
+      const zoomCap = document.getElementById("archive-zoom-cap");
+
+      document.querySelectorAll(".archive-photo").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (!modal || !zoomImg) return;
+          zoomImg.src = btn.dataset.full || "";
+          zoomImg.alt = btn.dataset.cap || "";
+          if (zoomCap) zoomCap.textContent = btn.dataset.cap || "";
+          modal.classList.add("is-open");
+          modal.setAttribute("aria-hidden", "false");
+          document.body.classList.add("lightbox-open");
+        });
+      });
+
+      modal?.querySelectorAll(".lightbox-close, .lightbox-backdrop").forEach((el) => {
+        el.addEventListener("click", () => {
+          modal.classList.remove("is-open");
+          modal.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("lightbox-open");
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
