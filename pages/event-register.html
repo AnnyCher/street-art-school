@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F6F6">
+  <meta name="description" content="Регистрация и оплата участия в фестивалях и воркшопах школы стрит-арта НЕхолст.">
+  <title>Регистрация и оплата — Мероприятия НЕхолст</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cart.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <span id="top" aria-hidden="true"></span>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Главная навигация">
+        <a href="index.html">Главная</a>
+        <a href="events.html" class="is-current">Мероприятия</a>
+        <a href="about.html">О компании</a>
+        <a href="merch.html">Мерч</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+
+      <a class="header-cta" href="events.html">
+        <span class="btn-text" data-text="К афише">К афише</span>
+        <span class="btn-icon">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="checkout-page section-pad" aria-labelledby="reg-page-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="checkout-topbar reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>НЕХОЛСТ EVENTS · РЕГИСТРАЦИЯ УЧАСТНИКА</span>
+          </div>
+
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="index.html">Главная</a>
+            <span>/</span>
+            <a href="events.html">Мероприятия</a>
+            <span>/</span>
+            <span aria-current="page">Регистрация / Оплата</span>
+          </nav>
+        </div>
+
+        <h1 class="checkout-main-title reveal" id="reg-page-title">
+          Бронируй <span>место</span><br>на площадке.
+        </h1>
+
+        <div class="checkout-layout">
+          <!-- ЛЕВАЯ КОЛОНКА: ВЫБРАННОЕ МЕРОПРИЯТИЕ И ИТОГ -->
+          <div class="cart-column reveal">
+            <div class="cart-box">
+              <div class="box-header">
+                <div>
+                  <span class="box-kicker">[ СОБЫТИЕ ]</span>
+                  <h2 id="summary-event-title">НЕхолст Fest: Весна на бетоне</h2>
+                </div>
+                <span class="items-badge" id="summary-type-badge">ПЛАТНОЕ</span>
+              </div>
+
+              <div class="cart-totals" style="margin-top: 22px; padding-top: 0; border-top: 0;">
+                <div class="total-line">
+                  <span>Формат</span>
+                  <strong id="summary-format">Фестиваль</strong>
+                </div>
+                <div class="total-line">
+                  <span>Участников</span>
+                  <strong id="summary-qty">1 чел.</strong>
+                </div>
+                <div class="total-line total-final">
+                  <span>К оплате</span>
+                  <strong id="summary-total">1 500 ₽</strong>
+                </div>
+              </div>
+            </div>
+
+            <a class="continue-shopping" href="events.html">
+              <span>← Выбрать другое мероприятие</span>
+            </a>
+          </div>
+
+          <!-- ПРАВАЯ КОЛОНКА: ДАННЫЕ УЧАСТНИКА И БЛОК ОПЛАТЫ -->
+          <div class="payment-column reveal">
+            <form class="payment-ticket" id="event-reg-form" novalidate>
+              <div class="box-header">
+                <div>
+                  <span class="box-kicker">[ 01 — ДАННЫЕ УЧАСТНИКА ]</span>
+                  <h2>Кто придёт?</h2>
+                </div>
+                <span class="ticket-num">PASS</span>
+              </div>
+
+              <label class="field" style="margin-top: 20px;">
+                <span>Мероприятие *</span>
+                <select name="eventSelect" id="event-select">
+                  <option value="fest-wall-2026" data-title="НЕхолст Fest: Весна на бетоне" data-format="Фестиваль" data-price="1500">НЕхолст Fest: Весна на бетоне — 1 500 ₽</option>
+                  <option value="stencil-lab" data-title="Многослойный трафарет: от фото до стены" data-format="Воркшоп" data-price="2200">Многослойный трафарет: от фото до стены — 2 200 ₽</option>
+                  <option value="lettering-jam" data-title="Динамичный леттеринг и кэпы" data-format="Воркшоп" data-price="1800">Динамичный леттеринг и кэпы — 1 800 ₽</option>
+                  <option value="open-sketch-night" data-title="Открытый скетч-вечер и разбор зинов" data-format="Встреча" data-price="0">Открытый скетч-вечер и разбор зинов — Бесплатно</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>ФИО участника *</span>
+                <input type="text" name="fullName" placeholder="Иванов Артём Сергеевич" required minlength="3">
+                <span class="field-error"></span>
+              </label>
+
+              <div class="form-grid-2">
+                <label class="field">
+                  <span>Телефон *</span>
+                  <input type="tel" name="phone" placeholder="+7 (999) 123-45-67" required>
+                  <span class="field-error"></span>
+                </label>
+
+                <label class="field">
+                  <span>Email *</span>
+                  <input type="email" name="email" placeholder="artem@example.ru" required>
+                  <span class="field-error"></span>
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Количество билетов</span>
+                <select name="ticketsQty" id="tickets-qty">
+                  <option value="1" selected>1 участник</option>
+                  <option value="2">2 участника</option>
+                  <option value="3">3 участника</option>
+                </select>
+              </label>
+
+              <!-- БЛОК ОПЛАТЫ (ПОКАЗЫВАЕТСЯ, ЕСЛИ МЕРОПРИЯТИЕ ПЛАТНОЕ) -->
+              <div id="paid-block">
+                <div class="ticket-divider" aria-hidden="true">
+                  <span>ОПЛАТА УЧАСТИЯ КАРТОЙ</span>
+                </div>
+
+                <div class="bank-card-wrapper">
+                  <div class="bank-card">
+                    <div class="bank-card-top">
+                      <span class="card-chip" aria-hidden="true"></span>
+                      <span class="card-brand" id="card-brand-badge">МИР / VISA / MC</span>
+                    </div>
+
+                    <div class="card-number-group">
+                      <label for="ev-card-number">НОМЕР КАРТЫ</label>
+                      <input type="text" id="ev-card-number" inputmode="numeric" placeholder="0000 0000 0000 0000" maxlength="19">
+                    </div>
+
+                    <div class="bank-card-bottom">
+                      <div class="card-holder-group">
+                        <label for="ev-card-holder">ДЕРЖАТЕЛЬ КАРТЫ</label>
+                        <input type="text" id="ev-card-holder" placeholder="ARTEM IVANOV">
+                      </div>
+                      <div>
+                        <label for="ev-card-expiry">СРОК</label>
+                        <input type="text" id="ev-card-expiry" inputmode="numeric" placeholder="ММ/ГГ" maxlength="5">
+                      </div>
+                      <div>
+                        <label for="ev-card-cvc">CVC</label>
+                        <input type="password" id="ev-card-cvc" inputmode="numeric" placeholder="•••" maxlength="3">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <p class="card-error-msg" id="reg-error-msg" aria-live="polite"></p>
+
+              <label class="consent">
+                <input type="checkbox" name="consent" required>
+                <span>Согласен(на) с правилами участия и обработкой персональных данных</span>
+              </label>
+
+              <button class="submit-button pay-submit-btn" type="submit" id="reg-submit-btn">
+                <span id="reg-btn-text">Оплатить 1 500 ₽</span>
+                <b>↗</b>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="index.html" aria-label="НЕхолст — на главную">
+        <span class="brand-mark">Н<span>Е</span></span>
+        <span class="brand-name">холст<span> / школа стрит-арта</span></span>
+      </a>
+      <p>НЕ жди вдохновения.<br>Создавай его сам.</p>
+      <a class="back-top" href="#top">НАВЕРХ <span>↑</span></a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> НЕХОЛСТ</span>
+      <span>СДЕЛАНО С ЛЮБОВЬЮ К УЛИЦАМ ✳</span>
+      <a href="mailto:hello@neholst.ru">HELLO@NEHOLST.RU</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="reg-success-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="reg-success-title">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-panel success-panel">
+      <button class="lightbox-close" type="button" aria-label="Закрыть окно">✕</button>
+      <div class="success-badge">ЗАПИСЬ ПОДТВЕРЖДЕНА ✳</div>
+      <h3 class="success-title" id="reg-success-title">Вы зарегистрированы!</h3>
+      <p class="success-text" id="reg-success-text">
+        Подтверждение и детали встречи отправлены на ваш email. Ждём в студии «НЕхолст»!
+      </p>
+      <a class="submit-button" href="events.html">
+        <span>Вернуться к мероприятиям</span>
+        <b>↗</b>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const eventSelect = document.getElementById("event-select");
+      const qtySelect = document.getElementById("tickets-qty");
+      const paidBlock = document.getElementById("paid-block");
+      const summaryTitle = document.getElementById("summary-event-title");
+      const summaryBadge = document.getElementById("summary-type-badge");
+      const summaryFormat = document.getElementById("summary-format");
+      const summaryQty = document.getElementById("summary-qty");
+      const summaryTotal = document.getElementById("summary-total");
+      const btnText = document.getElementById("reg-btn-text");
+
+      const params = new URLSearchParams(window.location.search);
+      const preselectId = params.get("event");
+      if (preselectId && eventSelect) {
+        const matchOpt = Array.from(eventSelect.options).find((o) => o.value === preselectId);
+        if (matchOpt) eventSelect.value = preselectId;
+      }
+
+      function formatRub(n) {
+        return `${Number(n || 0).toLocaleString("ru-RU")} ₽`;
+      }
+
+      function updateSummary() {
+        const opt = eventSelect?.selectedOptions?.[0];
+        if (!opt) return;
+        const unitPrice = Number(opt.dataset.price || 0);
+        const qty = Number(qtySelect?.value || 1);
+        const total = unitPrice * qty;
+        const isPaid = total > 0;
+
+        if (summaryTitle) summaryTitle.textContent = opt.dataset.title || opt.textContent;
+        if (summaryFormat) summaryFormat.textContent = opt.dataset.format || "Событие";
+        if (summaryQty) summaryQty.textContent = `${qty} чел.`;
+        if (summaryBadge) {
+          summaryBadge.textContent = isPaid ? "ПЛАТНОЕ" : "БЕСПЛАТНОЕ";
+        }
+        if (summaryTotal) {
+          summaryTotal.textContent = isPaid ? formatRub(total) : "0 ₽ (Бесплатно)";
+        }
+        if (paidBlock) {
+          paidBlock.hidden = !isPaid;
+        }
+        if (btnText) {
+          btnText.textContent = isPaid ? `Оплатить ${formatRub(total)}` : "Зарегистрироваться бесплатно";
+        }
+      }
+
+      eventSelect?.addEventListener("change", updateSummary);
+      qtySelect?.addEventListener("change", updateSummary);
+
+      const cardNum = document.getElementById("ev-card-number");
+      const cardBrand = document.getElementById("card-brand-badge");
+      const cardExp = document.getElementById("ev-card-expiry");
+      const cardHolder = document.getElementById("ev-card-holder");
+      const cardCvc = document.getElementById("ev-card-cvc");
+
+      cardNum?.addEventListener("input", () => {
+        const digits = cardNum.value.replace(/\D/g, "").slice(0, 16);
+        cardNum.value = digits.replace(/(\d{4})(?=\d)/g, "$1 ");
+        if (cardBrand) {
+          if (digits.startsWith("2")) cardBrand.textContent = "МИР";
+          else if (digits.startsWith("4")) cardBrand.textContent = "VISA";
+          else if (digits.startsWith("5")) cardBrand.textContent = "MASTERCARD";
+          else cardBrand.textContent = "МИР / VISA / MC";
+        }
+      });
+
+      cardExp?.addEventListener("input", () => {
+        let d = cardExp.value.replace(/\D/g, "").slice(0, 4);
+        if (d.length >= 3) d = `${d.slice(0, 2)}/${d.slice(2)}`;
+        cardExp.value = d;
+      });
+
+      cardHolder?.addEventListener("input", () => {
+        cardHolder.value = cardHolder.value.toUpperCase();
+      });
+
+      cardCvc?.addEventListener("input", () => {
+        cardCvc.value = cardCvc.value.replace(/\D/g, "").slice(0, 3);
+      });
+
+      const form = document.getElementById("event-reg-form");
+      const errMsg = document.getElementById("reg-error-msg");
+      const successModal = document.getElementById("reg-success-modal");
+      const successText = document.getElementById("reg-success-text");
+
+      form?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        let ok = true;
+        if (errMsg) errMsg.textContent = "";
+
+        form.querySelectorAll("input[required]").forEach((inp) => {
+          const field = inp.closest(".field");
+          const fe = field?.querySelector(".field-error");
+          if (!inp.value.trim()) {
+            ok = false;
+            field?.classList.add("is-invalid");
+            if (fe) fe.textContent = "Заполните это поле.";
+          } else {
+            field?.classList.remove("is-invalid");
+            if (fe) fe.textContent = "";
+          }
+        });
+
+        const opt = eventSelect?.selectedOptions?.[0];
+        const isPaid = Number(opt?.dataset.price || 0) * Number(qtySelect?.value || 1) > 0;
+
+        if (isPaid) {
+          const digits = (cardNum?.value || "").replace(/\D/g, "");
+          const exp = cardExp?.value || "";
+          const cvc = cardCvc?.value || "";
+          const holder = (cardHolder?.value || "").trim();
+          if (digits.length < 16 || exp.length < 5 || cvc.length < 3 || !holder) {
+            ok = false;
+            if (errMsg) errMsg.textContent = "Проверьте реквизиты банковской карты для оплаты.";
+          }
+        }
+
+        const consent = form.querySelector('input[name="consent"]');
+        if (!consent?.checked) {
+          ok = false;
+          if (errMsg && !errMsg.textContent) errMsg.textContent = "Подтвердите согласие с правилами участия.";
+        }
+
+        if (!ok) return;
+
+        const participantName = form.elements.fullName.value.trim();
+        const evTitle = opt?.dataset.title || "мероприятие";
+        if (successText) {
+          successText.textContent = `${participantName}, заявка на «${evTitle}» оформлена. Подробности отправлены на вашу почту.`;
+        }
+        if (successModal) {
+          successModal.classList.add("is-open");
+          successModal.setAttribute("aria-hidden", "false");
+          document.body.classList.add("lightbox-open");
+        }
+      });
+
+      successModal?.querySelectorAll(".lightbox-close, .lightbox-backdrop").forEach((el) => {
+        el.addEventListener("click", () => {
+          successModal.classList.remove("is-open");
+          successModal.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("lightbox-open");
+        });
+      });
+
+      updateSummary();
+    })();
+  </script>
+</body>
+</html>
