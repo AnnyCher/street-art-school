@@ -7,7 +7,7 @@
 - страницы: about.html, merch.html, product.html, tshirt.html, cart.html
 - стили: about.css, merch.css, product.css, cart.css
 
--2) Кузнецова Светлана:
+2) Кузнецова Светлана:
 - страницы: events.html, event.html, event-register.html, contact.html
 - стили: events.css, event.css, contact.css
 - Общая база — main:
